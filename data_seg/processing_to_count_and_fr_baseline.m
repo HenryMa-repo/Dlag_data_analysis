@@ -85,9 +85,6 @@
 clc;
 clear;
 
-addpath(genpath(fullfile('.', 'expo_tools')));
-addpath(genpath(fullfile('.', 'utils')));
-
 %% ----------------------- User parameters -----------------------
 root_folder = 'I:\np_data';
 runName = 'RafiL001p0120';
